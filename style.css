@@ -4,7 +4,8 @@
     box-sizing: border-box;
 }
 
-body {
+body
+{
     background-color: #cb021c;
     font-family: "roboto", sans-serif;
     margin: 0;
@@ -12,7 +13,8 @@ body {
 }
 
 
-a {
+a 
+{
     color: white;
     text-decoration: none;
 }
@@ -24,7 +26,8 @@ a {
     font-size: 3rem;
 }
 
-.phone {
+.phone 
+{
     position: fixed;
     top: 2rem;
     right: 2rem;
@@ -39,7 +42,8 @@ a {
     font-size: 2rem;
 }
 
-.logo i {
+.logo i
+{
     font-size: 3rem;
 }
 
@@ -48,13 +52,15 @@ a {
     margin: 0;
 }
 
-.logo p {
+.logo p
+{
     margin: 0;
     color:#1f1f1f;
     font-weight: bold;
 }
 
-.carousel-container {
+.carousel-container 
+{
     
     top: -6rem;
     overflow: hidden;
@@ -65,7 +71,8 @@ a {
 }
 
 
-.carousel {
+.carousel
+{
     
     position: absolute;
     left: 0;
@@ -75,13 +82,15 @@ a {
     display: flex;
 }
 
-.slide {
+.slide
+{
     
     width: 100vw;
     text-align: center;
 }
 
-.slide img {
+.slide img 
+{
     top: 10px;
     object-fit: cover;
     max-width: 400px;
@@ -89,14 +98,16 @@ a {
     
 }
 
-.slide h1 {
+.slide h1
+{
     padding: 1.5rem;
     color: white;
     font-size: 4rem;
     margin-top: -2rem;
 }
 
-.slide a {
+.slide a 
+{
     /* padding-top: -10rem; */
     background-color: #1f1f1f;
     border-radius: 2rem;
@@ -105,7 +116,8 @@ a {
     font-size: 1.5rem';
 }
 
-.arrow {
+.arrow 
+{
     background-color: transparent;
     border: none;
     cursor: pointer;
@@ -118,7 +130,8 @@ a {
 
 }
 
-.left-arrow {
+.left-arrow 
+{
     left: 2rem;
 }
 
