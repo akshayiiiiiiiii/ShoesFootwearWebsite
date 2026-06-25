@@ -125,13 +125,6 @@ Open index.html in your browser
 
 ---
 
-##Links
-
-Connect With Me
-
-GitHub: https://github.com/shubham-sharma-03/ShoesFootwearWebsite         
-LinkedIn: https://www.linkedin.com/in/shubhamsharma2004/
-
 ## 👨‍💻 Author
 
 **Shubham Sharma**
@@ -148,6 +141,13 @@ Java Backend Developer | Full Stack Learner
 - CSS
 - JavaScript
 - Git & GitHub
+
+- ##Links
+
+Connect With Me
+
+GitHub: https://github.com/shubham-sharma-03/ShoesFootwearWebsite         
+LinkedIn: https://www.linkedin.com/in/shubhamsharma2004/
 
 ---
 
